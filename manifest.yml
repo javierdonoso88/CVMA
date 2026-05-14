@@ -1,0 +1,7 @@
+applications:
+  - name: cvma
+    memory: 64M
+    disk_quota: 256M
+    buildpacks:
+      - staticfile_buildpack
+    path: dist
